@@ -1,0 +1,46 @@
+Query : What are the risk factors associated with ovarian cancer?
+================================================================================
+RESULT 1
+
+Distance: 0.3383632302284241
+
+Document ID: medical_0
+
+Retrieved content:
+Side effects or other health conditions may prompt a change of plan. Key points The ovaries are a pair of grapesized organs in the pelvis. They make hormones and eggs for sexual reproduction. Most ovarian cancers affect the layer of tissue surrounding the ovaries, called the epithelium. High-grade serous carcinoma (HGSC) and high-grade endometrioid carcinoma are the most common types of ovarian tumors. Less common ovarian cancers can start in the epithelium, in tissues that support the ovaries, or in the reproductive (egg) cells of the ovary. Treating ovarian cancer takes a team of experts. Gynecologic oncologists and medical oncologists often work together to plan your treatment. 2 Testing for ovarian cancer Abdominal and pelvic exam Imaging tests Biopsy Family history and genetic testing Nutritional and digestive tract health Blood tests Biomarker testing Key points This chapter describes the testing used to learn more about suspected ovarian cancer, including whether surgery is possible. Ovarian cancer can cause changes in the body that you can feel or notice.
+================================================================================
+RESULT 2
+
+Distance: 0.42237424850463867
+
+Document ID: medical_0
+
+Retrieved content:
+Certain genetic conditions may increase the risk for these tumors.
+================================================================================
+RESULT 3
+
+Distance: 0.45725375413894653
+
+Document ID: medical_0
+
+Retrieved content:
+But you might not have symptoms until the tumor has grown large or the cancer has spread. Common symptoms include: Feeling bloated Heartburn and indigestion Pain or pressure in the pelvis or belly Trouble eating or feeling full fast Having to urinate often or urgently Pain during sex These symptoms can also be caused by hormonal changes or other common health problems. Ovarian cancer is more likely to be the cause if the symptoms: h Began less than 1 year ago, h Occur more than 12 days per month, and Are becoming more severe over time. If your provider suspects ovarian cancer based on your symptoms, you will have testing as described in this chapter. Testing helps determine the clinical (pre-treatment) stage. The clinical stage provides a best guess of how far the cancer has spread. It is a best guess because surgery is needed in order to know exactly how much cancer is in the body. Testing also helps determine whether surgery first is the best treatment. Having surgery first may not be possible based on the size and location of the tumor, or because of other health factors. Abdominal and pelvic exam Your provider will feel different areas of your belly. This is called an abdominal exam. They are checking to see if organs are of normal size, are soft or hard, or cause pain when touched. Your doctor will also feel for signs of fluid buildup (ascites) in the belly area or around the ovaries. Your provider will also feel for abnormal changes in the size, shape, or position of your ovaries, cervix, and uterus. This is called a pelvic exam. A widening instrument, called a speculum, is used to view your vagina and cervix. A sample of cells may be removed for testing. This is known as a Pap test. It is used to detect cervical cancer or pre-cancer, not ovarian cancer. Sometimes, a biopsy of the uterine lining (an endometrial biopsy) may be part of the initial evaluation during the pelvic exam. This test can rule out a uterine cancer. An exam of the rectum and vagina together may also be done to check for cancer in the space between the rectum and vagina. This is called a rectovaginal exam. Imaging tests Imaging tests can show the location, size, and shape of an ovarian tumor. They can also show if the cancer has spread beyond the ovaries. Your care team will tell you how to prepare for your imaging tests. Ultrasound Ultrasound is often the first imaging test used to look for ovarian cancer. It uses sound waves to make pictures of areas inside of the body. Ultrasound is good at showing the size, shape, and location of the ovaries, fallopian tubes, uterus, and nearby tissues. It can also show if there is a mass in the ovary and whether the mass is solid or filled with fluid. The 2 types of ultrasounds that may be used to look for ovarian cancer are described next. Both are done using a hand-held device called an ultrasound probe. Ultrasounds are generally painless, but you may feel some discomfort when the probe is inserted. For a transabdominal ultrasound, a gel will be spread on your abdomen and pelvis. The gel helps to make the pictures clearer. Your doctor will place the probe on your skin and guide it back and forth in the gel. For a transvaginal ultrasound, your doctor will insert the probe into your vagina. This may help the doctor see your ovaries more clearly. Transvaginal ultrasound Ultrasound uses sound waves to make pictures of the inside of the body. For a transvaginal ultrasound, a probe is inserted into the vagina. Ultrasounds are generally painless, but you may feel some discomfort when the probe is inserted. CT Imaging to look for ovarian cancer may include computed tomography (CT) scans of your abdomen, pelvis, and chest. CT scans are good at showing if the cancer has spread outside of the ovaries. They may also show if nearby lymph nodes are bigger than normal. This can be a sign that the cancer has spread. If you can have it, a substance called contrast is used to make the pictures clearer. Before the scan you will be asked to drink a large glass of oral contrast. A contrast agent will also be injected into your vein. It may cause you to feel flushed or get hives. Rarely, allergic reactions can occur.
+================================================================================
+RESULT 4
+
+Distance: 0.460449755191803
+
+Document ID: medical_0
+
+Retrieved content:
+They increase during treatment and gradually decrease once treatment is over. When the ovaries are included in the radiation field, it causes premature (early) menopause. The symptoms are similar to those caused by surgical menopause, as described above. Ovarian transposition is a surgery that moves one or both ovaries out of the range of the External beam radiation therapy A large machine aims radiation at the tumor, passing through skin and other tissue to reach it. radiation beam.
+================================================================================
+RESULT 5
+
+Distance: 0.48295164108276367
+
+Document ID: medical_0
+
+Retrieved content:
+The testing is done on normal tissue–either blood, saliva, or a cheek swab. Those with a positive genetic test or who have a strong cancer family history should see a health expert. This is typically a genetic counselor. A genetic counselor has special training to help patients understand changes in genes that are related to disease. There are many other hereditary syndromes besides BRCA and Lynch. Genetic testing typically tests for all of them. Commercial genetic tests currently available over the counter look for the most common gene mutations, but aren't comprehensive. In addition to testing for germline (inherited) BRCA mutations, the tumor itself should be tested for mutations in the BRCA and related genes. These are known as somatic or tumor mutations. Genetic testing is recommended for everyone diagnosed with ovarian cancer. It can determine if you have a mutation in the BRCA genes, or in other genes that play a role in hereditary cancer. Nutritional and digestive tract health Your provider may ask about your diet and eating habits. Symptoms of ovarian cancer include bloating, pain in the pelvis or abdomen, difficulty eating, and feeling full quickly. These symptoms may cause you to eat less in general, or to eat foods lacking in nutrients.
