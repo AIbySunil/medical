@@ -34,10 +34,11 @@ For every query, the system retrieves the top 5 most relevant chunks along with 
 Performance Evaluation
 The system was tested using 100 requests. I measured embedding generation time, database retrieval time and total query processing time.
 
-Component	P50	     P70	    P100
-Embedding	6.82 ms	 7.75 ms	40.30 ms
-Retrieval	1.92 ms	 2.01 ms	4.30 ms
-Total	    8.69 ms	 9.57 ms	42.44 ms
+| Component | P50 | P70 | P100 |
+|-----------|-----|-----|------|
+| Embedding | 6.82 ms | 7.75 ms | 40.30 ms |
+| Retrieval | 1.92 ms | 2.01 ms | 4.30 ms |
+| Total | 8.69 ms | 9.57 ms | 42.44 ms |
 
 P50 represents median latency, P70 represents the 70th percentile and P100 represents the maximum observed latency.
 Running the Project
