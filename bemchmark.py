@@ -1,4 +1,3 @@
-
 import chromadb
 import time
 import numpy as np
